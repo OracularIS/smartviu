@@ -18,6 +18,7 @@
 | **2026.1.3.4**   | [Snowflake Bug Fix](/version2026.1.3.4.md) |
 | **2026.1.3.5**   | [Report Title, Clear Button & Security Fixes](/version2026.1.3.5.md) |
 | **2026.1.3.6**   | [Code Block Support & Action Context](/version2026.1.3.6.md) |
+| **2026.1.3.7**   | [Paging Fixes & Component ID Cleanup](/version2026.1.3.7.md) |
 
 
 
