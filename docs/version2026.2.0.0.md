@@ -12,10 +12,10 @@
 - **Format Improvements** – The **Format** button now lays out MOCA and SQL like the MOCA client.
 - **Bug Fixes** – Fixes for formatting, action button labels and role handling, plus general cleanup.
 
-## SmartViu Maintenance now requires its own role
+### Important: SmartViu Maintenance Role
 
-Access to **SmartViu Maintenance** is now controlled by a new role, `USR_SMARTVIU_MNT` (**SmartViu Maintenance**). The upgrade creates the role but does not assign it to any users.
+!> **Action required after upgrading:** assign the **SmartViu Maintenance** role (`USR_SMARTVIU_MNT`) to every user who creates, edits or deletes SmartViu reports. Without it, **SmartViu Maintenance** will not appear in their menu.
 
-**Action required after upgrading:** assign `USR_SMARTVIU_MNT` to each user who creates, edits or deletes SmartViu reports. Those users should also have `USR_SMARTVIU` (**SmartViu**) so they can see SmartViu in the menu. Without the new role, **SmartViu Maintenance** will not appear in their menu.
-
-Users who only view reports need `USR_SMARTVIU` and do not need the new role.
+- The upgrade creates the role but does not assign it to any users.
+- These users should also have the **SmartViu** role (`USR_SMARTVIU`) to see SmartViu in the menu.
+- Users who only view reports need only the **SmartViu** role.
