@@ -2,20 +2,15 @@
 
 ## Release Notes
 
-- **Detail Actions** – Detail reports can now have their own action buttons, which run with the values of the selected detail row.
-- **Detail Hyperlinks** – Hyperlinks now work on detail grid columns as well as on the main grid.
-- **Display Order** – Reports, details, actions and detail actions can now be put in order. The order is used in the **Reports** tree, the action buttons and the detail tabs.
-- **SmartViu Maintenance** – **Command Maintenance** is renamed to **SmartViu Maintenance** and now has its own role. See **SmartViu Maintenance now requires its own role** below.
-- **Menu Access by Role** – The **SmartViu** menu item now shows only to users with the **SmartViu** role (`USR_SMARTVIU`), and **SmartViu Maintenance** only to users with the **SmartViu Maintenance** role (`USR_SMARTVIU_MNT`).
-- **Related Items Tabs** – The SmartViu Maintenance edit page now shows a report's **Details**, **Actions** and **Hyperlinks**, and a detail report's **Detail Actions** and **Detail Hyperlinks**, in tabs with drag and drop ordering.
-- **Generated IDs** – IDs for new details, actions and hyperlinks are now generated from the main report.
-- **Delete Includes Related Items** – Deleting a report also deletes its details, actions and hyperlinks, and deleting a detail report also deletes its detail actions and detail hyperlinks. The confirmation lists every related item before anything is deleted.
-- **Items Without a Report** – Details, actions and hyperlinks whose report no longer exists now show in the **Command Listing**, so they can be opened or deleted.
-- **Format Improvements** – The **Format** button now lays out MOCA and SQL in the same way as the MOCA client, and the syntax editor fits short windows.
-- **Toolbar Order** – SmartViu Maintenance buttons are now in the order **Find**, **Save**, **Clear**, **Unassign**, **Delete**, **Help**.
-- **Page Heading Fix** – The edit page heading now shows the saved description.
-- **Bug Fixes** – **Format** keeps `--` comments intact, action button labels stay correct when a description contains a comma, and saving a detail, action or hyperlink keeps its own role.
-- **General Bug Fixes** – Minor fixes and code cleanup.
+- **Detail Actions** – Detail reports can now have their own action buttons, which run on the selected detail row.
+- **Detail Hyperlinks** – Hyperlinks now work on detail grid columns as well as the main grid.
+- **Display Order** – Reports, details and actions can now be put in order, and SmartViu shows them in that order.
+- **SmartViu Maintenance** – **Command Maintenance** is renamed to **SmartViu Maintenance** and has its own role.
+- **Menu Access by Role** – SmartViu and SmartViu Maintenance now show in the menu only to users with their role.
+- **Related Items Tabs** – A report's details, actions and hyperlinks are now managed in tabs on its edit page.
+- **Delete Includes Related Items** – Deleting a report also deletes its related items, which are listed in the confirmation.
+- **Format Improvements** – The **Format** button now lays out MOCA and SQL like the MOCA client.
+- **Bug Fixes** – Fixes for formatting, action button labels and role handling, plus general cleanup.
 
 ## SmartViu Maintenance now requires its own role
 
