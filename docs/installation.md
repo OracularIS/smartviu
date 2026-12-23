@@ -28,12 +28,7 @@ package structure.
 The LES rollout package contains the backend deployment folders located under the pkg directory.
 
 <div style="text-align: left;">
-  <img src="./Attachments/r1.png"
-       alt="undirectedmenu"
-       style="height: 200px; margin: auto; display: block; cursor: zoom-in;
-              border: 2px solid #000000; border-radius: 4px;"
-       onclick="this.style.height='400px'; this.style.cursor='zoom-out';"
-       ondblclick="this.style.height='200px'; this.style.cursor='zoom-in';">
+  <img src="./Attachments/r1.png" alt="undirectedmenu" style="max-width: 50%; height: auto; margin:auto; display:block; cursor: zoom-in; border: 2px solid #000000; border-radius: 4px;" onclick="this.style.maxWidth='100%'; this.style.cursor='zoom-out';" ondblclick="this.style.maxWidth='50%'; this.style.cursor='zoom-in';">
    </div>
 
 
@@ -42,12 +37,7 @@ The LES rollout package contains the backend deployment folders located under th
 The REFS rollout package contains the frontend/screen deployment folders located under the pkg directory.
 
 <div style="text-align: left;">
-  <img src="./Attachments/r2.png"
-       alt="undirectedmenu"
-       style="height: 200px; margin: auto; display: block; cursor: zoom-in;
-              border: 2px solid #000000; border-radius: 4px;"
-       onclick="this.style.height='400px'; this.style.cursor='zoom-out';"
-       ondblclick="this.style.height='200px'; this.style.cursor='zoom-in';">
+  <img src="./Attachments/r2.png" alt="undirectedmenu" style="max-width: 50%; height: auto; margin:auto; display:block; cursor: zoom-in; border: 2px solid #000000; border-radius: 4px;" onclick="this.style.maxWidth='100%'; this.style.cursor='zoom-out';" ondblclick="this.style.maxWidth='50%'; this.style.cursor='zoom-in';">
    </div>
 
 
@@ -74,12 +64,7 @@ Before installing the rollout run the script `env.bat` in
 `cd %LESDIR%\data`.
 
 <div style="text-align: left;">
-  <img src="./Attachments/=r4.png"
-       alt="undirectedmenu"
-       style="height: 200px; margin: auto; display: block; cursor: zoom-in;
-              border: 2px solid #000000; border-radius: 4px;"
-       onclick="this.style.height='400px'; this.style.cursor='zoom-out';"
-       ondblclick="this.style.height='200px'; this.style.cursor='zoom-in';">
+  <img src="./Attachments/=r4.png" alt="undirectedmenu" style="max-width: 50%; height: auto; margin:auto; display:block; cursor: zoom-in; border: 2px solid #000000; border-radius: 4px;" onclick="this.style.maxWidth='100%'; this.style.cursor='zoom-out';" ondblclick="this.style.maxWidth='50%'; this.style.cursor='zoom-in';">
    </div>
 
 ### 3. Run the LES Rollout
@@ -95,12 +80,7 @@ Follow the steps below for each LES rollout folder:
 `perl rollout.pl <rollout_name>`
 
 <div style="text-align: left;">
-  <img src="./Attachments/r3.png"
-       alt="undirectedmenu"
-       style="height: 200px; margin: auto; display: block; cursor: zoom-in;
-              border: 2px solid #000000; border-radius: 4px;"
-       onclick="this.style.height='400px'; this.style.cursor='zoom-out';"
-       ondblclick="this.style.height='200px'; this.style.cursor='zoom-in';">
+  <img src="./Attachments/r3.png" alt="undirectedmenu" style="max-width: 50%; height: auto; margin:auto; display:block; cursor: zoom-in; border: 2px solid #000000; border-radius: 4px;" onclick="this.style.maxWidth='100%'; this.style.cursor='zoom-out';" ondblclick="this.style.maxWidth='50%'; this.style.cursor='zoom-in';">
    </div>
 
  The rollout will start installing in your system.
@@ -124,12 +104,7 @@ Follow the steps below for each REFS rollout folder:
     `perl rollout.pl <rollout_name>`
 
     <div style="text-align: left;">
-    <img src="./Attachments/r5.png"
-        alt="undirectedmenu"
-        style="height: 200px; margin: auto; display: block; cursor: zoom-in;
-                border: 2px solid #000000; border-radius: 4px;"
-        onclick="this.style.height='400px'; this.style.cursor='zoom-out';"
-        ondblclick="this.style.height='200px'; this.style.cursor='zoom-in';">
+    <img src="./Attachments/r5.png" alt="undirectedmenu" style="max-width: 50%; height: auto; margin:auto; display:block; cursor: zoom-in; border: 2px solid #000000; border-radius: 4px;" onclick="this.style.maxWidth='100%'; this.style.cursor='zoom-out';" ondblclick="this.style.maxWidth='50%'; this.style.cursor='zoom-in';">
     </div>
 
     The rollout will start installing in your system.

@@ -48,6 +48,10 @@ The relationship between the Smart Viu role and option is maintained in the `les
 | Option         | Role         |
 | -------------- | ------------ |
 | optUsrSmartViu | USR_SMARTVIU |
+| optUsrSmartViu | USR_SMARTVIU_MNT |
+| optUsrSmartViuMnt | USR_SMARTVIU_MNT |
+
+The **SmartViu Maintenance** role (`USR_SMARTVIU_MNT`) gives access to SmartViu Maintenance through `optUsrSmartViuMnt`, and to the SmartViu data it uses through `optUsrSmartViu`.
 
 
 ### Example

@@ -1,55 +1,57 @@
-# CRUD Functionalities
+# Add, Edit and Delete Reports
 
-## Add New LES Command
+## Find Reports
 
-1. Click on the "New" button to add a new LES Command.
+1. Click the **Filters** button above the grid to show the filter fields: **LES Command ID**, **Description**, **Role ID** and **Report Group**.
 
-2. Enter the required information for the new LES command like LES command ID, description, etc.
+2. Enter the values to search for, or leave them blank to list every report.
 
-3. Assign a role to the LES Command from the dropdown menu. Users can add multiple roles to a single LES Command.
+3. Click the **Find** button. The **Command Listing** shows the matching main reports.
 
-4. Write the MOCA Script in the local syntax field and make sure you follow the format for writing the script for LES Commands.
+    <img src="./Attachments/Mnt_Filters.png" alt="Filters" style="max-width: 50%; height: auto; margin:auto; display:block; cursor: zoom-in; border: 2px solid #000000; border-radius: 4px;" onclick="this.style.maxWidth='100%'; this.style.cursor='zoom-out';" ondblclick="this.style.maxWidth='50%'; this.style.cursor='zoom-in';">
 
-5. Click on the "Save" button to add the LES Command.
+## Add New Report
 
-    <img src="./Attachments/maintenance_1.png" alt="undirectedmenu" style="height: 250px; width:500px;margin:auto;display:block; cursor: zoom-in; 
-    border: 2px solid #000000; border-radius: 4px;"
-    onclick="this.style.height='400px'; this.style.cursor='zoom-out';" 
-    ondblclick="this.style.height='200px'; this.style.cursor='zoom-in';">
+1. Click the **Add** button above the grid. The **New command** page opens.
 
-    <img src="./Attachments/Add_LES_Cmd2.png" alt="undirectedmenu" style="height: 250px; width:500px;margin:auto;display:block; cursor: zoom-in; 
-    border: 2px solid #000000; border-radius: 4px;"
-    onclick="this.style.height='400px'; this.style.cursor='zoom-out';" 
-    ondblclick="this.style.height='200px'; this.style.cursor='zoom-in';">
+2. Enter a unique **LES Command ID**.
 
-## Delete LES Command
+3. Select one or more roles in **Role ID**, and the **Report Group**.
 
-1. Click on the "Find" button to load the LES command record in the grid.
+4. Enter the **Description**.
 
-2. Select a record from the grid.
+5. Set **Auto Run** to **Yes** to run the report as soon as it is opened, and **Allow Multi-Select** to **Yes** to let users select more than one row.
 
-3. Click on the "Delete" button to delete this command.
+6. Write the MOCA script in **Local Syntax**. Follow the format in [LES Commands](./bundles/lescmd/writescript.md).
 
-4. This will delete the LES command as well as the role assigned to the LES command.
+7. Click the **Save** button.
 
-    <img src="./Attachments/m2.png"
-    alt="undirectedmenu" style="height: 250px; width:500px;margin:auto;display:block; cursor: zoom-in; 
-    border: 2px solid #000000; border-radius: 4px;"
-    onclick="this.style.height='400px'; this.style.cursor='zoom-out';" 
-    ondblclick="this.style.height='200px'; this.style.cursor='zoom-in';" >
+    <img src="./Attachments/Mnt_New.png" alt="Add new report" style="max-width: 50%; height: auto; margin:auto; display:block; cursor: zoom-in; border: 2px solid #000000; border-radius: 4px;" onclick="this.style.maxWidth='100%'; this.style.cursor='zoom-out';" ondblclick="this.style.maxWidth='50%'; this.style.cursor='zoom-in';">
 
-## Update LES Command
+Details, actions and hyperlinks are added from the report's tabs. See [Details, Actions and Hyperlinks](./bundles/lescmd/relateditems.md).
 
-1. Click on the "Find" button and select a record from the grid which you want to update.
+## Edit Report
 
-2. Edit the required fields like local syntax or descriptions.
+1. Click the **Find** button, then click the report's **LES Command ID** in the grid. The report opens on the **Main** tab.
 
-3. Click on the "Save" button and the data will be updated.
+2. Change the fields or the **Local Syntax** as needed. The **LES Command ID** cannot be changed.
 
-    <img src="./Attachments/m3.png"
-    alt="undirectedmenu" style="height: 250px; width:500px;margin:auto;display:block; cursor: zoom-in; 
-    border: 2px solid #000000; border-radius: 4px;"
-    onclick="this.style.height='400px'; this.style.cursor='zoom-out';" 
-    ondblclick="this.style.height='200px'; this.style.cursor='zoom-in';">
+3. Click the **Save** button.
 
-    ---
+4. Click **Back** to return to the **Command Listing**.
+
+    <img src="./Attachments/Mnt_Edit.png" alt="Edit report" style="max-width: 50%; height: auto; margin:auto; display:block; cursor: zoom-in; border: 2px solid #000000; border-radius: 4px;" onclick="this.style.maxWidth='100%'; this.style.cursor='zoom-out';" ondblclick="this.style.maxWidth='50%'; this.style.cursor='zoom-in';">
+
+## Delete Report
+
+1. Open the report, or tick it in the **Command Listing**.
+
+2. Click the **Delete** button. The confirmation lists the related items that are deleted with the report: its details, actions and hyperlinks, and the detail actions and detail hyperlinks of its details. Click **OK** to delete the report, its related items and the roles assigned to them.
+
+    <img src="./Attachments/Mnt_Delete.png" alt="Delete report" style="max-width: 50%; height: auto; margin:auto; display:block; cursor: zoom-in; border: 2px solid #000000; border-radius: 4px;" onclick="this.style.maxWidth='100%'; this.style.cursor='zoom-out';" ondblclick="this.style.maxWidth='50%'; this.style.cursor='zoom-in';">
+
+## Clear
+
+Click the **Clear** button to clear the fields and return to the **Command Listing**.
+
+---

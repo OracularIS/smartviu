@@ -55,12 +55,7 @@ To configure the Smart Assistant server connection, use the following policy:
 4. Copy the generated connection ID.
 
 <div style="text-align: left;">
-    <img src="./Attachments/integration.png"
-        alt="undirectedmenu"
-        style="height: 200px; margin: auto; display: block; cursor: zoom-in;
-                border: 2px solid #000000; border-radius: 4px;"
-        onclick="this.style.height='400px'; this.style.cursor='zoom-out';"
-        ondblclick="this.style.height='200px'; this.style.cursor='zoom-in';">
+    <img src="./Attachments/integration.png" alt="undirectedmenu" style="max-width: 50%; height: auto; margin:auto; display:block; cursor: zoom-in; border: 2px solid #000000; border-radius: 4px;" onclick="this.style.maxWidth='100%'; this.style.cursor='zoom-out';" ondblclick="this.style.maxWidth='50%'; this.style.cursor='zoom-in';">
     </div>
 
 5. Add the required service links in the API Endpoint URL section.
