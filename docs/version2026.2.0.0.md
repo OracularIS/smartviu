@@ -18,3 +18,10 @@
 - The upgrade creates the role but does not assign it to any users.
 - These users should also have the **SmartViu** role (`USR_SMARTVIU`) to see SmartViu in the menu.
 - Users who only view reports need only the **SmartViu** role.
+
+### Important: Leftover Items in SmartViu Maintenance
+
+!> **Review after upgrading:** SmartViu Maintenance now lists details, actions and hyperlinks whose report no longer exists. These leftover items appear at the top of the list and should be deleted.
+
+- They were left behind when reports were deleted in earlier versions.
+- They are not used by SmartViu, so deleting them is safe.
