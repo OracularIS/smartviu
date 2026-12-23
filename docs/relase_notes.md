@@ -19,6 +19,7 @@
 | **2026.1.3.5**   | [Report Title, Clear Button & Security Fixes](/version2026.1.3.5.md) |
 | **2026.1.3.6**   | [Code Block Support & Action Context](/version2026.1.3.6.md) |
 | **2026.1.3.7**   | [Paging Fixes & Component ID Cleanup](/version2026.1.3.7.md) |
+| **2026.2.0.0**   | [Detail Actions, Display Order & SmartViu Maintenance](/version2026.2.0.0.md) |
 
 
 

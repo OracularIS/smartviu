@@ -7,17 +7,11 @@ To apply grid coloring:
 
 1. Click on the **“Color Config Window”** button.
 
-    <img src="./Attachments/t11.png" alt="undirectedmenu" style="height: 150px; width:500px;margin:auto;display:block; cursor: zoom-in; 
-    border: 2px solid #000000; border-radius: 4px;"
-    onclick="this.style.height='400px'; this.style.cursor='zoom-out';" 
-    ondblclick="this.style.height='200px'; this.style.cursor='zoom-in';">
+    <img src="./Attachments/t11.png" alt="undirectedmenu" style="max-width: 50%; height: auto; margin:auto; display:block; cursor: zoom-in; border: 2px solid #000000; border-radius: 4px;" onclick="this.style.maxWidth='100%'; this.style.cursor='zoom-out';" ondblclick="this.style.maxWidth='50%'; this.style.cursor='zoom-in';">
 
 3. A new pop-up window will open where you can define the criteria for applying color coding to the grid.
 
-    <img src="./Attachments/t10.png" alt="undirectedmenu" style="height: 200px; width:500px;margin:auto;display:block; cursor: zoom-in; 
-    border: 2px solid #000000; border-radius: 4px;"
-    onclick="this.style.height='400px'; this.style.cursor='zoom-out';" 
-    ondblclick="this.style.height='200px'; this.style.cursor='zoom-in';">
+    <img src="./Attachments/t10.png" alt="undirectedmenu" style="max-width: 50%; height: auto; margin:auto; display:block; cursor: zoom-in; border: 2px solid #000000; border-radius: 4px;" onclick="this.style.maxWidth='100%'; this.style.cursor='zoom-out';" ondblclick="this.style.maxWidth='50%'; this.style.cursor='zoom-in';">
 
 4. In the pop-up window, you can add, update, or delete criteria for grid coloring using the respective buttons:
 
@@ -37,10 +31,7 @@ To apply grid coloring:
 
 5. Now, check the grid coloring applied to the main grid.
 
-    <img src="./Attachments/t12.png" alt="undirectedmenu" style="height: 120px;margin:auto;display:block; cursor: zoom-in; 
-    border: 2px solid #000000; border-radius: 4px;"
-    onclick="this.style.height='400px'; this.style.cursor='zoom-out';" 
-    ondblclick="this.style.height='200px'; this.style.cursor='zoom-in';">
+    <img src="./Attachments/t12.png" alt="undirectedmenu" style="max-width: 50%; height: auto; margin:auto; display:block; cursor: zoom-in; border: 2px solid #000000; border-radius: 4px;" onclick="this.style.maxWidth='100%'; this.style.cursor='zoom-out';" ondblclick="this.style.maxWidth='50%'; this.style.cursor='zoom-in';">
 
     *Note: Ensure that you have defined clear and specific criteria for each column or row to make the grid coloring meaningful and helpful.*
 

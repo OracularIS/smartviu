@@ -1,6 +1,6 @@
 # SmartViu Screen
 
-The SmartViu screen is designed for end-users to easily view and work with the reports created in the **OSSI - LES Command Maintenance** Screen. It provides:
+The SmartViu screen is designed for end-users to easily view and work with the reports created in the **SmartViu Maintenance** screen. It provides:
 
 - A user-friendly interface to view report lists.
 - Options to perform actions on grid data.
@@ -9,7 +9,7 @@ The SmartViu screen is designed for end-users to easily view and work with the r
 ## Main Components
 
 - [View Report List and Report Data](./bundles/smartviuf/viewreport.md)
-- [View and Process Detailed Actions](./bundles/smartviuf/viewdetailaction.md)
+- [View Details and Detail Actions](./bundles/smartviuf/viewdetailaction.md)
 - [View and Process Grid Actions](./bundles/smartviuf/viewgridaction.md)
 - [View and Process Hyperlink](./bundles/smartviuf/viewhyperlink.md)
 - [Grid Coloring Functionality](./bundles/smartviuf/gridcolor.md)
